@@ -1,0 +1,53 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.menuItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: var(--bg);
+  border-radius: 0.5rem;
+}
+
+.itemInfo {
+  flex: 1;
+}
+
+.itemName {
+  font-size: 1.125rem;
+  margin-bottom: 0.25rem;
+}
+
+.itemPrice {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.itemActions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.status {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.available {
+  color: var(--success);
+}
+
+.unavailable {
+  color: var(--danger);
+}

@@ -1,0 +1,28 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.filters {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.filterBtn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  background: var(--bg);
+  transition: all 0.2s;
+}
+
+.filterBtn:hover {
+  background: var(--border);
+}
+
+.filterBtn.active {
+  background: var(--primary);
+  color: white;
+}

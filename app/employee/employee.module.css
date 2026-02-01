@@ -1,0 +1,210 @@
+.header {
+  margin-bottom: 2rem;
+}
+
+.subtitle {
+  color: var(--text-light);
+  margin-top: 0.5rem;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.statCard {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.statIcon {
+  font-size: 2.5rem;
+}
+
+.statContent {
+  flex: 1;
+}
+
+.statLabel {
+  color: var(--text-light);
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.statValue {
+  font-size: 1.875rem;
+  font-weight: 700;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.taskList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.taskItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: var(--bg);
+  border-radius: 0.5rem;
+}
+
+.taskInfo {
+  flex: 1;
+}
+
+.taskTitle {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.taskDetail {
+  color: var(--text-light);
+  font-size: 0.875rem;
+}
+
+.badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.preparing {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.ready {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.delivered {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.completed {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.emptyState {
+  text-align: center;
+  color: var(--text-light);
+  padding: 2rem;
+}
+
+.attendanceCard {
+  padding: 2rem;
+  text-align: center;
+}
+
+.attendanceStatus {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.attendanceText {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.attendanceTime {
+  color: var(--text-light);
+  margin-bottom: 1.5rem;
+}
+
+.checkInBtn {
+  padding: 1rem 2rem;
+  background: var(--success);
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.checkInBtn:hover {
+  background: #059669;
+}
+
+.checkOutBtn {
+  padding: 1rem 2rem;
+  background: var(--danger);
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.checkOutBtn:hover {
+  background: #dc2626;
+}
+
+.performanceCard {
+  padding: 2rem;
+  text-align: center;
+}
+
+.pointsBadge {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.pointsLabel {
+  color: var(--text-light);
+  margin-bottom: 2rem;
+}
+
+.performanceStats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.performanceStat {
+  padding: 1rem;
+  background: var(--bg);
+  border-radius: 0.5rem;
+}
+
+.performanceStatValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.performanceStatLabel {
+  font-size: 0.875rem;
+  color: var(--text-light);
+  margin-top: 0.25rem;
+}

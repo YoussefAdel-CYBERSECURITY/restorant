@@ -1,0 +1,176 @@
+.header {
+  margin-bottom: 2rem;
+}
+
+.subtitle {
+  color: var(--text-light);
+  margin-top: 0.5rem;
+}
+
+.branchInfo {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.branchDetail {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.branchLabel {
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.statCard {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.statCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.statIcon {
+  font-size: 2.5rem;
+}
+
+.statContent {
+  flex: 1;
+}
+
+.statLabel {
+  color: var(--text-light);
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.statValue {
+  font-size: 1.875rem;
+  font-weight: 700;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.actionsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.actionCard {
+  padding: 1.5rem;
+  background: var(--bg);
+  border: 2px solid var(--border);
+  border-radius: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.actionCard:hover {
+  border-color: var(--primary);
+  background: var(--card);
+  transform: translateY(-2px);
+}
+
+.actionIcon {
+  font-size: 2rem;
+}
+
+.actionLabel {
+  font-weight: 500;
+  text-align: center;
+}
+
+.orderList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.orderItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background: var(--bg);
+  border-radius: 0.5rem;
+}
+
+.orderId {
+  font-weight: 600;
+}
+
+.orderTable {
+  color: var(--text-light);
+  font-size: 0.875rem;
+}
+
+.orderStatus {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.preparing {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.ready {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.delivered {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.orderTotal {
+  font-weight: 600;
+}
+
+.emptyState {
+  text-align: center;
+  color: var(--text-light);
+  padding: 2rem;
+}

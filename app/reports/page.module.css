@@ -1,0 +1,42 @@
+.title {
+  margin-bottom: 2rem;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.statValue {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.reportsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.reportCard {
+  text-align: center;
+  padding: 1rem;
+}
+
+.reportIcon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.reportCard h3 {
+  margin-bottom: 0.5rem;
+}
+
+.reportDesc {
+  color: var(--text-light);
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+}
